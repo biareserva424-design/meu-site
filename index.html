@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Para você ❤️</title>
+
+<style>
+body {
+  background: black;
+  color: #00ff88;
+  font-family: monospace;
+  text-align: center;
+  padding: 40px;
+}
+
+button {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #00ff88;
+  background: transparent;
+  color: #00ff88;
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Carregando sistema...</h2>
+<p>Aguarde...</p>
+
+<button onclick="abrir()">Continuar</button>
+
+<div id="area" class="hidden">
+  <h3>Resultado:</h3>
+  <p>Você é meu código favorito ❤️</p>
+  
+  <button onclick="msg()">Executar script</button>
+</div>
+
+<script>
+function abrir() {
+  document.getElementById("area").classList.remove("hidden");
+}
+
+function msg() {
+  alert("Erro 404: entre milhões de pessoas, voce sempre sera a correta para mim ❤️");
+}
+</script>
+
+</body>
+</html>
